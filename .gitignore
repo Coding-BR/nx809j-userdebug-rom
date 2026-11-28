@@ -1,0 +1,11 @@
+/downloads/
+/extracted/
+/debug/
+*.z01
+*.z02
+*.z03
+*.z04
+*.z05
+*.z06
+*.z07
+/debug.zip

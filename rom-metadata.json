@@ -1,0 +1,16 @@
+{
+  "device": "NX809J",
+  "product": "REDMAGIC 11 Pro",
+  "build": "1.2.8-beta2",
+  "locale": "English",
+  "package_format": "multi-volume ZIP",
+  "release_tag": "v1.2.8-beta2",
+  "release_assets": 8,
+  "archive_bytes": 13230237491,
+  "unpacked_files": 110,
+  "unpacked_bytes": 20295212802,
+  "verification": {
+    "tool": "7-Zip 26.02",
+    "result": "passed"
+  }
+}
